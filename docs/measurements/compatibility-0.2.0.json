@@ -1,0 +1,47 @@
+{
+  "version": "0.2.0",
+  "windowsBuild": 22635,
+  "readOnly": true,
+  "displays": [
+    {
+      "model": "GM001J",
+      "connector": "HDMI",
+      "width": 3840,
+      "height": 2160,
+      "hz": 120,
+      "route": "ddc",
+      "matching": "serial",
+      "brightnessReadable": true,
+      "otherReadableVcp": [
+        "0x12",
+        "0x60",
+        "0x62"
+      ],
+      "hdrSupported": true,
+      "hdrActive": false,
+      "hdrSource": "DisplayConfig+EDID",
+      "hdrSwitchable": true,
+      "hdrLimited": false
+    },
+    {
+      "model": "27M2N5810",
+      "connector": "DisplayPort",
+      "width": 2160,
+      "height": 3840,
+      "hz": 120,
+      "route": "ddc",
+      "matching": "serial",
+      "brightnessReadable": true,
+      "otherReadableVcp": [
+        "0x12",
+        "0x60",
+        "0x62"
+      ],
+      "hdrSupported": true,
+      "hdrActive": false,
+      "hdrSource": "DisplayConfig+EDID",
+      "hdrSwitchable": true,
+      "hdrLimited": false
+    }
+  ]
+}

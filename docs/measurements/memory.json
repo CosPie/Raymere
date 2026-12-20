@@ -1,0 +1,98 @@
+{
+  "Version": "0.1.0",
+  "SHA256": "406AD702276DD652763F802B732359EDEBEDBF44BD902E4D2661E311D3C8CC33",
+  "OS": "Windows 11 Pro x64 22635",
+  "Scale": 1.75,
+  "Measurements": [
+    {
+      "Label": "Cold tray",
+      "Application": "lumatray",
+      "Samples": 10,
+      "Seconds": 11.32,
+      "ProcessCount": 1,
+      "PrivateMiB": 3.8,
+      "WorkingSetMiB": 13.29,
+      "CpuMs": 0.0
+    },
+    {
+      "Label": "Native quick controls",
+      "Application": "lumatray",
+      "Samples": 10,
+      "Seconds": 11.59,
+      "ProcessCount": 1,
+      "PrivateMiB": 20.33,
+      "WorkingSetMiB": 35.31,
+      "CpuMs": 0.0
+    },
+    {
+      "Label": "WebView2 quick controls",
+      "Application": "lumatray",
+      "Samples": 10,
+      "Seconds": 11.42,
+      "ProcessCount": 7,
+      "PrivateMiB": 190.55,
+      "WorkingSetMiB": 360.99,
+      "CpuMs": 125.0
+    },
+    {
+      "Label": "WebView2 quick controls after reclaim",
+      "Application": "lumatray",
+      "Samples": 10,
+      "Seconds": 11.45,
+      "ProcessCount": 1,
+      "PrivateMiB": 6.33,
+      "WorkingSetMiB": 26.63,
+      "CpuMs": 0.0
+    },
+    {
+      "Label": "Main window with native panel cache",
+      "Application": "lumatray",
+      "Samples": 10,
+      "Seconds": 11.5,
+      "ProcessCount": 8,
+      "PrivateMiB": 316.13,
+      "WorkingSetMiB": 381.75,
+      "CpuMs": 281.25
+    },
+    {
+      "Label": "Minimized main window",
+      "Application": "lumatray",
+      "Samples": 10,
+      "Seconds": 11.47,
+      "ProcessCount": 8,
+      "PrivateMiB": 234.19,
+      "WorkingSetMiB": 120.06,
+      "CpuMs": 15.62
+    },
+    {
+      "Label": "Settings, after restoring minimized window",
+      "Application": "lumatray",
+      "Samples": 10,
+      "Seconds": 11.49,
+      "ProcessCount": 8,
+      "PrivateMiB": 362.52,
+      "WorkingSetMiB": 227.15,
+      "CpuMs": 125.0
+    },
+    {
+      "Label": "After closing main window",
+      "Application": "lumatray",
+      "Samples": 10,
+      "Seconds": 11.38,
+      "ProcessCount": 1,
+      "PrivateMiB": 9.72,
+      "WorkingSetMiB": 34.08,
+      "CpuMs": 0.0
+    },
+    {
+      "Label": "Twinkle Tray 1.17.2 existing settings session",
+      "Application": "Twinkle Tray",
+      "Samples": 10,
+      "Seconds": 11.73,
+      "ProcessCount": 6,
+      "PrivateMiB": 458.34,
+      "WorkingSetMiB": 578.07,
+      "CpuMs": 0.0
+    }
+  ]
+}

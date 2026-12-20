@@ -1,0 +1,416 @@
+{
+  "Version": "0.1.0",
+  "SHA256": "406AD702276DD652763F802B732359EDEBEDBF44BD902E4D2661E311D3C8CC33",
+  "Runs": [
+    {
+      "Iteration": 1,
+      "Core": {
+        "drainMs": 61.5267,
+        "driverDelayMs": 50,
+        "durationMs": 2061,
+        "events": 240,
+        "finalRaw": 83,
+        "monitors": [
+          {
+            "failures": 0,
+            "lastMs": 50.0,
+            "merged": 199,
+            "retries": 0,
+            "submitted": 240,
+            "writes": 41
+          },
+          {
+            "failures": 0,
+            "lastMs": 50.0,
+            "merged": 199,
+            "retries": 0,
+            "submitted": 240,
+            "writes": 41
+          }
+        ],
+        "simulated": true,
+        "submitP50us": 1.5,
+        "submitP95us": 2.4,
+        "submitP99us": 5.8,
+        "targetHz": 120
+      },
+      "UI": {
+        "drawMs": {
+          "max": 1.676,
+          "p50": 0.781,
+          "p95": 1.031,
+          "p99": 1.26
+        },
+        "driverDelayMs": 50,
+        "elapsedMs": 2000.2914999999998,
+        "events": 240,
+        "finalRaw": 83,
+        "firstFrameMs": 27.0338,
+        "height": 765,
+        "inputAndLayoutMs": {
+          "max": 0.398,
+          "p50": 0.026,
+          "p95": 0.126,
+          "p99": 0.294
+        },
+        "monitors": [
+          {
+            "failures": 0,
+            "lastMs": 50.0,
+            "merged": 199,
+            "retries": 0,
+            "submitted": 240,
+            "writes": 41
+          },
+          {
+            "failures": 0,
+            "lastMs": 50.0,
+            "merged": 199,
+            "retries": 0,
+            "submitted": 240,
+            "writes": 41
+          }
+        ],
+        "renderer": "Direct2D software, hidden HWND",
+        "scale": 1.75,
+        "simulated": true,
+        "targetHz": 120,
+        "totalMs": {
+          "max": 1.761,
+          "p50": 0.815,
+          "p95": 1.1,
+          "p99": 1.349
+        },
+        "width": 672
+      }
+    },
+    {
+      "Iteration": 2,
+      "Core": {
+        "drainMs": 62.2521,
+        "driverDelayMs": 50,
+        "durationMs": 2062,
+        "events": 240,
+        "finalRaw": 83,
+        "monitors": [
+          {
+            "failures": 0,
+            "lastMs": 50.2,
+            "merged": 199,
+            "retries": 0,
+            "submitted": 240,
+            "writes": 41
+          },
+          {
+            "failures": 0,
+            "lastMs": 50.2,
+            "merged": 199,
+            "retries": 0,
+            "submitted": 240,
+            "writes": 41
+          }
+        ],
+        "simulated": true,
+        "submitP50us": 1.6,
+        "submitP95us": 2.2,
+        "submitP99us": 5.5,
+        "targetHz": 120
+      },
+      "UI": {
+        "drawMs": {
+          "max": 1.422,
+          "p50": 0.769,
+          "p95": 1.013,
+          "p99": 1.29
+        },
+        "driverDelayMs": 50,
+        "elapsedMs": 2000.0151,
+        "events": 240,
+        "finalRaw": 83,
+        "firstFrameMs": 27.711199999999998,
+        "height": 765,
+        "inputAndLayoutMs": {
+          "max": 0.423,
+          "p50": 0.025,
+          "p95": 0.158,
+          "p99": 0.231
+        },
+        "monitors": [
+          {
+            "failures": 0,
+            "lastMs": 50.5,
+            "merged": 199,
+            "retries": 0,
+            "submitted": 240,
+            "writes": 41
+          },
+          {
+            "failures": 0,
+            "lastMs": 50.5,
+            "merged": 199,
+            "retries": 0,
+            "submitted": 240,
+            "writes": 41
+          }
+        ],
+        "renderer": "Direct2D software, hidden HWND",
+        "scale": 1.75,
+        "simulated": true,
+        "targetHz": 120,
+        "totalMs": {
+          "max": 1.448,
+          "p50": 0.799,
+          "p95": 1.127,
+          "p99": 1.388
+        },
+        "width": 672
+      }
+    },
+    {
+      "Iteration": 3,
+      "Core": {
+        "drainMs": 61.3232,
+        "driverDelayMs": 50,
+        "durationMs": 2061,
+        "events": 240,
+        "finalRaw": 83,
+        "monitors": [
+          {
+            "failures": 0,
+            "lastMs": 50.2,
+            "merged": 199,
+            "retries": 0,
+            "submitted": 240,
+            "writes": 41
+          },
+          {
+            "failures": 0,
+            "lastMs": 50.1,
+            "merged": 199,
+            "retries": 0,
+            "submitted": 240,
+            "writes": 41
+          }
+        ],
+        "simulated": true,
+        "submitP50us": 1.4,
+        "submitP95us": 2.2,
+        "submitP99us": 7.0,
+        "targetHz": 120
+      },
+      "UI": {
+        "drawMs": {
+          "max": 1.511,
+          "p50": 0.772,
+          "p95": 1.163,
+          "p99": 1.315
+        },
+        "driverDelayMs": 50,
+        "elapsedMs": 2000.1943999999999,
+        "events": 240,
+        "finalRaw": 83,
+        "firstFrameMs": 26.5883,
+        "height": 765,
+        "inputAndLayoutMs": {
+          "max": 0.278,
+          "p50": 0.026,
+          "p95": 0.161,
+          "p99": 0.25
+        },
+        "monitors": [
+          {
+            "failures": 0,
+            "lastMs": 50.3,
+            "merged": 199,
+            "retries": 0,
+            "submitted": 240,
+            "writes": 41
+          },
+          {
+            "failures": 0,
+            "lastMs": 50.3,
+            "merged": 199,
+            "retries": 0,
+            "submitted": 240,
+            "writes": 41
+          }
+        ],
+        "renderer": "Direct2D software, hidden HWND",
+        "scale": 1.75,
+        "simulated": true,
+        "targetHz": 120,
+        "totalMs": {
+          "max": 1.772,
+          "p50": 0.802,
+          "p95": 1.239,
+          "p99": 1.365
+        },
+        "width": 672
+      }
+    },
+    {
+      "Iteration": 4,
+      "Core": {
+        "drainMs": 61.4531,
+        "driverDelayMs": 50,
+        "durationMs": 2061,
+        "events": 240,
+        "finalRaw": 83,
+        "monitors": [
+          {
+            "failures": 0,
+            "lastMs": 50.0,
+            "merged": 199,
+            "retries": 0,
+            "submitted": 240,
+            "writes": 41
+          },
+          {
+            "failures": 0,
+            "lastMs": 50.0,
+            "merged": 199,
+            "retries": 0,
+            "submitted": 240,
+            "writes": 41
+          }
+        ],
+        "simulated": true,
+        "submitP50us": 1.6,
+        "submitP95us": 2.2,
+        "submitP99us": 4.5,
+        "targetHz": 120
+      },
+      "UI": {
+        "drawMs": {
+          "max": 1.341,
+          "p50": 0.782,
+          "p95": 1.047,
+          "p99": 1.247
+        },
+        "driverDelayMs": 50,
+        "elapsedMs": 2000.3872999999999,
+        "events": 240,
+        "finalRaw": 83,
+        "firstFrameMs": 27.4698,
+        "height": 765,
+        "inputAndLayoutMs": {
+          "max": 0.27,
+          "p50": 0.026,
+          "p95": 0.156,
+          "p99": 0.233
+        },
+        "monitors": [
+          {
+            "failures": 0,
+            "lastMs": 50.5,
+            "merged": 199,
+            "retries": 0,
+            "submitted": 240,
+            "writes": 41
+          },
+          {
+            "failures": 0,
+            "lastMs": 50.5,
+            "merged": 199,
+            "retries": 0,
+            "submitted": 240,
+            "writes": 41
+          }
+        ],
+        "renderer": "Direct2D software, hidden HWND",
+        "scale": 1.75,
+        "simulated": true,
+        "targetHz": 120,
+        "totalMs": {
+          "max": 1.38,
+          "p50": 0.814,
+          "p95": 1.137,
+          "p99": 1.275
+        },
+        "width": 672
+      }
+    },
+    {
+      "Iteration": 5,
+      "Core": {
+        "drainMs": 59.149899999999995,
+        "driverDelayMs": 50,
+        "durationMs": 2059,
+        "events": 240,
+        "finalRaw": 83,
+        "monitors": [
+          {
+            "failures": 0,
+            "lastMs": 50.1,
+            "merged": 199,
+            "retries": 0,
+            "submitted": 240,
+            "writes": 41
+          },
+          {
+            "failures": 0,
+            "lastMs": 50.1,
+            "merged": 199,
+            "retries": 0,
+            "submitted": 240,
+            "writes": 41
+          }
+        ],
+        "simulated": true,
+        "submitP50us": 1.7,
+        "submitP95us": 2.7,
+        "submitP99us": 3.5,
+        "targetHz": 120
+      },
+      "UI": {
+        "drawMs": {
+          "max": 1.405,
+          "p50": 0.789,
+          "p95": 1.003,
+          "p99": 1.262
+        },
+        "driverDelayMs": 50,
+        "elapsedMs": 2000.3639999999998,
+        "events": 240,
+        "finalRaw": 83,
+        "firstFrameMs": 27.436700000000002,
+        "height": 765,
+        "inputAndLayoutMs": {
+          "max": 0.407,
+          "p50": 0.027,
+          "p95": 0.167,
+          "p99": 0.266
+        },
+        "monitors": [
+          {
+            "failures": 0,
+            "lastMs": 50.1,
+            "merged": 199,
+            "retries": 0,
+            "submitted": 240,
+            "writes": 41
+          },
+          {
+            "failures": 0,
+            "lastMs": 50.1,
+            "merged": 199,
+            "retries": 0,
+            "submitted": 240,
+            "writes": 41
+          }
+        ],
+        "renderer": "Direct2D software, hidden HWND",
+        "scale": 1.75,
+        "simulated": true,
+        "targetHz": 120,
+        "totalMs": {
+          "max": 1.589,
+          "p50": 0.821,
+          "p95": 1.13,
+          "p99": 1.33
+        },
+        "width": 672
+      }
+    }
+  ]
+}

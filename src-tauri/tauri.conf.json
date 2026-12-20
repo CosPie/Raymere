@@ -1,0 +1,29 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Raymere",
+  "version": "0.2.6",
+  "identifier": "app.lumatray.desktop",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://127.0.0.1:1420",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [],
+    "security": {
+      "csp": "default-src 'self'; connect-src ipc: http://ipc.localhost; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; object-src 'none'; frame-src 'none'; base-uri 'none'"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis"],
+    "resources": { "THIRD-PARTY.txt": "THIRD-PARTY.txt", "../LICENSE": "LICENSE.txt" },
+    "icon": ["icons/32x32.png", "icons/128x128.png", "icons/icon.ico"],
+    "category": "Utility",
+    "shortDescription": "Multi-display brightness controls for Windows",
+    "windows": {
+      "nsis": { "installMode": "currentUser", "languages": ["SimpChinese", "TradChinese", "English", "Japanese", "Korean", "German", "French", "Spanish"], "displayLanguageSelector": true }
+    }
+  }
+}

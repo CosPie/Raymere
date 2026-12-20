@@ -1,0 +1,170 @@
+{
+  "date": "2026-12-20",
+  "windows": 22635,
+  "gpu": "RTX 4080",
+  "refreshHz": 120,
+  "intervalMs": 600,
+  "profiles": [
+    {
+      "version": "0.1.3",
+      "sha256": "235B4CF8DE83D8424CF846E701FC844B85DDC468992C85E3CDD5558B6EADA474",
+      "demo": true,
+      "eco": false,
+      "focused": true,
+      "canvas": true,
+      "scale": 1.75,
+      "measurements": [
+        {
+          "Label": "tray",
+          "Application": "LumaTray",
+          "Samples": 5,
+          "Seconds": 3.66,
+          "ProcessCount": 1,
+          "PrivateMiB": 3.87,
+          "WorkingSetMiB": 13.2,
+          "CpuMs": 0
+        },
+        {
+          "Label": "home",
+          "Application": "LumaTray",
+          "Samples": 5,
+          "Seconds": 3.95,
+          "ProcessCount": 7,
+          "PrivateMiB": 371.83,
+          "WorkingSetMiB": 395.6,
+          "CpuMs": 31.25
+        },
+        {
+          "Label": "settings",
+          "Application": "LumaTray",
+          "Samples": 5,
+          "Seconds": 3.82,
+          "ProcessCount": 7,
+          "PrivateMiB": 390.34,
+          "WorkingSetMiB": 387.46,
+          "CpuMs": 0
+        },
+        {
+          "Label": "return",
+          "Application": "LumaTray",
+          "Samples": 5,
+          "Seconds": 4.04,
+          "ProcessCount": 1,
+          "PrivateMiB": 6.88,
+          "WorkingSetMiB": 27.01,
+          "CpuMs": 0
+        }
+      ]
+    },
+    {
+      "version": "0.2.0",
+      "sha256": "52C3504FFA39CB0AA251B347F0182D36A45C5AF475FDD9710A53652B3AF623A8",
+      "demo": true,
+      "eco": false,
+      "focused": true,
+      "canvas": true,
+      "scale": 1.75,
+      "measurements": [
+        {
+          "Label": "tray",
+          "Application": "lumatray",
+          "Samples": 5,
+          "Seconds": 3.6,
+          "ProcessCount": 1,
+          "PrivateMiB": 3.9,
+          "WorkingSetMiB": 13.26,
+          "CpuMs": 0
+        },
+        {
+          "Label": "home",
+          "Application": "lumatray",
+          "Samples": 5,
+          "Seconds": 3.63,
+          "ProcessCount": 7,
+          "PrivateMiB": 266.45,
+          "WorkingSetMiB": 394.42,
+          "CpuMs": 78.12
+        },
+        {
+          "Label": "settings",
+          "Application": "lumatray",
+          "Samples": 5,
+          "Seconds": 3.66,
+          "ProcessCount": 7,
+          "PrivateMiB": 267.1,
+          "WorkingSetMiB": 383.61,
+          "CpuMs": 0
+        },
+        {
+          "Label": "return",
+          "Application": "lumatray",
+          "Samples": 5,
+          "Seconds": 3.8,
+          "ProcessCount": 1,
+          "PrivateMiB": 6.42,
+          "WorkingSetMiB": 26.74,
+          "CpuMs": 0
+        }
+      ]
+    },
+    {
+      "version": "0.2.0",
+      "sha256": "52C3504FFA39CB0AA251B347F0182D36A45C5AF475FDD9710A53652B3AF623A8",
+      "demo": false,
+      "eco": true,
+      "focused": true,
+      "canvas": false,
+      "scale": 1.75,
+      "measurements": [
+        {
+          "Label": "tray",
+          "Application": "lumatray",
+          "Samples": 5,
+          "Seconds": 3.6,
+          "ProcessCount": 1,
+          "PrivateMiB": 3.84,
+          "WorkingSetMiB": 13.43,
+          "CpuMs": 0
+        },
+        {
+          "Label": "home",
+          "Application": "lumatray",
+          "Samples": 5,
+          "Seconds": 3.68,
+          "ProcessCount": 7,
+          "PrivateMiB": 127.48,
+          "WorkingSetMiB": 381.9,
+          "CpuMs": 0
+        },
+        {
+          "Label": "settings",
+          "Application": "lumatray",
+          "Samples": 5,
+          "Seconds": 3.73,
+          "ProcessCount": 7,
+          "PrivateMiB": 126.02,
+          "WorkingSetMiB": 385.23,
+          "CpuMs": 0
+        },
+        {
+          "Label": "return",
+          "Application": "lumatray",
+          "Samples": 5,
+          "Seconds": 3.65,
+          "ProcessCount": 1,
+          "PrivateMiB": 6.64,
+          "WorkingSetMiB": 27.02,
+          "CpuMs": 0
+        }
+      ]
+    }
+  ],
+  "webview2": {
+    "width": 1434,
+    "height": 339,
+    "ambientFps": 60,
+    "simulatedPointerFps": 120,
+    "settingsFrames": 0,
+    "settingsSampleMs": 540
+  }
+}

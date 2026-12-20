@@ -1,0 +1,75 @@
+{
+  "description": "Read-only process restarts with unchanged cables. No reconnection, sleep or writes.",
+  "trials": [
+    {
+      "attempt": 1,
+      "count": 2,
+      "readable": 2,
+      "sameMapping": true,
+      "ms": 126.96
+    },
+    {
+      "attempt": 2,
+      "count": 2,
+      "readable": 2,
+      "sameMapping": true,
+      "ms": 121.86
+    },
+    {
+      "attempt": 3,
+      "count": 2,
+      "readable": 2,
+      "sameMapping": true,
+      "ms": 123.36
+    },
+    {
+      "attempt": 4,
+      "count": 2,
+      "readable": 2,
+      "sameMapping": true,
+      "ms": 120.86
+    },
+    {
+      "attempt": 5,
+      "count": 2,
+      "readable": 2,
+      "sameMapping": true,
+      "ms": 130.63
+    },
+    {
+      "attempt": 6,
+      "count": 2,
+      "readable": 2,
+      "sameMapping": true,
+      "ms": 120.86
+    },
+    {
+      "attempt": 7,
+      "count": 2,
+      "readable": 2,
+      "sameMapping": true,
+      "ms": 120.22
+    },
+    {
+      "attempt": 8,
+      "count": 2,
+      "readable": 2,
+      "sameMapping": true,
+      "ms": 119.19
+    },
+    {
+      "attempt": 9,
+      "count": 2,
+      "readable": 2,
+      "sameMapping": true,
+      "ms": 122.99
+    },
+    {
+      "attempt": 10,
+      "count": 2,
+      "readable": 2,
+      "sameMapping": true,
+      "ms": 119.0
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+[
+  {
+    "Version": "0.1.1",
+    "Sha256": "935D57966357EDCB37AD4E85CBF2A3B4BA5F4B67065AA2ED9598AB741C791B3E",
+    "Cold": {
+      "Label": "Cold tray",
+      "Application": "LumaTray",
+      "Samples": 6,
+      "Seconds": 4.83,
+      "ProcessCount": 1,
+      "PrivateMiB": 3.9,
+      "WorkingSetMiB": 13.25,
+      "CpuMs": 0.0
+    },
+    "Open": {
+      "Label": "Control center",
+      "Application": "LumaTray",
+      "Samples": 6,
+      "Seconds": 4.87,
+      "ProcessCount": 7,
+      "PrivateMiB": 297.51,
+      "WorkingSetMiB": 344.54,
+      "CpuMs": 0.0
+    },
+    "Tray": {
+      "Label": "Back to tray",
+      "Application": "LumaTray",
+      "Samples": 8,
+      "Seconds": 6.7,
+      "ProcessCount": 1,
+      "PrivateMiB": 6.58,
+      "WorkingSetMiB": 26.96,
+      "CpuMs": 0.0
+    }
+  },
+  {
+    "Version": "0.1.2",
+    "Sha256": "7DCE25E5791E3D88E2528499563250DC86782AC6A0CE486DCDF5FE1EB522062E",
+    "Cold": {
+      "Label": "Cold tray",
+      "Application": "lumatray",
+      "Samples": 6,
+      "Seconds": 4.83,
+      "ProcessCount": 1,
+      "PrivateMiB": 3.84,
+      "WorkingSetMiB": 13.22,
+      "CpuMs": 0.0
+    },
+    "Open": {
+      "Label": "Control center",
+      "Application": "lumatray",
+      "Samples": 6,
+      "Seconds": 4.95,
+      "ProcessCount": 7,
+      "PrivateMiB": 330.2,
+      "WorkingSetMiB": 384.77,
+      "CpuMs": 46.88
+    },
+    "Tray": {
+      "Label": "Back to tray",
+      "Application": "lumatray",
+      "Samples": 8,
+      "Seconds": 6.76,
+      "ProcessCount": 1,
+      "PrivateMiB": 6.55,
+      "WorkingSetMiB": 26.9,
+      "CpuMs": 0.0
+    }
+  }
+]

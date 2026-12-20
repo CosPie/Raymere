@@ -1,0 +1,10 @@
+{
+  "Label": "demo-tray",
+  "Application": "lumatray",
+  "Samples": 61,
+  "Seconds": 60.28,
+  "ProcessCount": 1,
+  "PrivateMiB": 3.8,
+  "WorkingSetMiB": 13.19,
+  "CpuMs": 0.0
+}

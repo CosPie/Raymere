@@ -1,0 +1,54 @@
+name: Windows checks
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+    tags: ['v*']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: windows-latest
+    timeout-minutes: 60
+    defaults:
+      run:
+        shell: pwsh
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - run: rustup toolchain install stable --profile minimal --component clippy,rustfmt
+      - run: rustup default stable
+      - run: npm ci
+      - run: npm run preflight
+      - name: Check tag against the application version
+        if: github.ref_type == 'tag'
+        run: |
+          $version = (Get-Content package.json -Raw | ConvertFrom-Json).version
+          if ($env:GITHUB_REF_NAME -cne "v$version") { throw 'Tag version mismatch' }
+      - run: cargo fetch --locked --manifest-path src-tauri/Cargo.toml
+      - run: npm run notices -- --check
+      - run: npm run verify
+      - run: npm run test:gallery
+      - run: npm run release
+      - run: ./scripts/package.ps1 -Versioned
+      - name: Save review files without publishing a release
+        if: github.event_name == 'workflow_dispatch' || github.ref_type == 'tag'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: Raymere-windows-x64
+          retention-days: 7
+          if-no-files-found: error
+          path: |
+            artifacts/*/*_x64-setup.exe
+            artifacts/*/*_x64-portable.zip
+            artifacts/*/*_source.zip
+            artifacts/*/SHA256SUMS.txt
