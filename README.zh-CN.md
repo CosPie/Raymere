@@ -8,6 +8,13 @@
 | :---: | :---: |
 | ![映昼控制中心展示两台模拟显示器的独立亮度滑杆和四个快捷场景](docs/images/raymere-header-zh-CN.gif) | ![在托盘快调中绑定两台模拟显示器，将亮度同步到 72%，再切换到明亮场景](docs/images/raymere-tray-zh-CN.gif) |
 
+## 托盘常驻轻，滑杆跟手
+
+- **[3.80 MiB](docs/measurements/tray-0.2.0.json)**　仅启动托盘、未打开控制中心时，连续采样 60 秒的平均私有内存占用（v0.2.0）。
+- **[0.635 ms](docs/measurements/drag-0.2.6.json)**　原生快调滑杆从输入到提交绘制的耗时，取 120 Hz 下五轮测试的 P95 中位数，不含显示器背光响应（v0.2.6）。
+
+两项测试均在 Windows 11 上使用模拟显示器完成。[测试方法与完整数据](docs/PERFORMANCE.md)
+
 ## 让多块屏幕按比例调光
 
 笔记本调到 40%，外接屏调到 60%，看起来刚好一样亮。打开**亮度绑定**，两块屏的亮度都不会跳变。把外接屏拖到 **75%**，笔记本就跟到 **50%**。
@@ -36,6 +43,6 @@
 
 ## 项目资料
 
-[使用指南](docs/GUIDE.zh-CN.md) · [反馈显示器兼容性](https://github.com/CosPie/Raymere/issues/new?template=display-report.md) · [参与贡献](CONTRIBUTING.md#参与贡献) · [性能实测](docs/PERFORMANCE.md) · [MIT 许可](LICENSE) · [第三方声明](src-tauri/THIRD-PARTY.txt)
+[使用指南](docs/GUIDE.zh-CN.md) · [反馈显示器兼容性](https://github.com/CosPie/Raymere/issues/new?template=display-report.md) · [参与贡献](CONTRIBUTING.md#参与贡献) · [MIT 许可](LICENSE) · [第三方声明](src-tauri/THIRD-PARTY.txt)
 
 映昼（Raymere）受 [Twinkle Tray](https://github.com/xanderfrangos/twinkle-tray) 启发，使用 Rust 和 Tauri 独立开发。

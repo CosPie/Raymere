@@ -8,6 +8,13 @@
 | :---: | :---: |
 | ![Raymere’s control center with separate brightness sliders for two simulated displays and four saved scenes.](docs/images/raymere-header.gif) | ![The tray panel links two simulated displays, matches both to 72% and switches to the Bright scene.](docs/images/raymere-tray.gif) |
 
+## Lightweight in the tray, responsive as you drag
+
+- **[3.80 MiB](docs/measurements/tray-0.2.0.json)** average private memory over 60 seconds with only the tray running, before opening the control center (v0.2.0).
+- **[0.635 ms](docs/measurements/drag-0.2.6.json)** from slider input to drawing submission in the native tray panel at 120 Hz. Median of five P95s, excluding monitor response (v0.2.6).
+
+Both benchmarks used simulated displays on Windows 11. [Test setup and results](docs/PERFORMANCE.md)
+
 ## Keep your screens in balance
 
 Your laptop at 40% and your monitor at 60% can look equally bright. Turn on **Link brightness** and neither value changes. Drag the monitor to **75%** and the laptop follows to **50%**.
@@ -36,6 +43,6 @@ If an external monitor doesn't respond, enable **DDC/CI** in its on-screen menu.
 
 ## Project
 
-[Report a display](https://github.com/CosPie/Raymere/issues/new?template=display-report.md) · [Build or contribute](CONTRIBUTING.md) · [Benchmarks](docs/PERFORMANCE.md) · [MIT license](LICENSE) · [Third-party notices](src-tauri/THIRD-PARTY.txt)
+[Report a display](https://github.com/CosPie/Raymere/issues/new?template=display-report.md) · [Build or contribute](CONTRIBUTING.md) · [MIT license](LICENSE) · [Third-party notices](src-tauri/THIRD-PARTY.txt)
 
 Raymere is an independent Rust and Tauri project inspired by [Twinkle Tray](https://github.com/xanderfrangos/twinkle-tray).
