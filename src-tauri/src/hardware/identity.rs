@@ -9,11 +9,11 @@ pub(super) struct Descriptor {
     pub key: Option<String>,
     pub pq: bool,
 }
-fn valid(block: &[u8]) -> bool {
-    block.len() == 128 && block.iter().fold(0u8, |sum, v| sum.wrapping_add(*v)) == 0
+fn valid(block: &[u8; 128]) -> bool {
+    block.iter().fold(0u8, |sum, v| sum.wrapping_add(*v)) == 0
 }
 
-fn has_pq(block: &[u8]) -> bool {
+fn has_pq(block: &[u8; 128]) -> bool {
     if !valid(block) || block[0] != 2 || !(4..=127).contains(&block[2]) {
         return false;
     }
@@ -36,23 +36,21 @@ fn has_pq(block: &[u8]) -> bool {
 }
 
 fn parse(bytes: &[u8]) -> Descriptor {
-    if bytes.len() < 128
-        || !valid(&bytes[..128])
-        || bytes[..8] != [0, 255, 255, 255, 255, 255, 255, 0]
-    {
+    let ([base, extensions @ ..], _) = bytes.as_chunks::<128>() else {
+        return Descriptor::default();
+    };
+    if !valid(base) || base[..8] != [0, 255, 255, 255, 255, 255, 255, 0] {
         return Descriptor::default();
     }
-    let pq = bytes[128..]
-        .chunks_exact(128)
-        .take(bytes[126] as usize)
-        .any(has_pq);
-    let serial = bytes[54..126]
-        .chunks_exact(18)
+    let pq = extensions.iter().take(base[126] as usize).any(has_pq);
+    let (descriptors, _) = base[54..126].as_chunks::<18>();
+    let serial = descriptors
+        .iter()
         .find(|v| v[..5] == [0, 0, 0, 255, 0])
         .and_then(|v| std::str::from_utf8(&v[5..]).ok())
         .unwrap_or("")
         .trim_matches(|c: char| c.is_ascii_whitespace() || c == '\0');
-    let number = u32::from_le_bytes(bytes[12..16].try_into().unwrap());
+    let number = u32::from_le_bytes(base[12..16].try_into().unwrap());
     let serial = if serial.len() >= 4
         && serial.is_ascii()
         && !serial.eq_ignore_ascii_case("default")
@@ -61,12 +59,12 @@ fn parse(bytes: &[u8]) -> Descriptor {
     {
         serial.as_bytes()
     } else if !matches!(number, 0 | 1 | 0xffffffff | 0x01010101 | 0x12345678) {
-        &bytes[12..16]
+        &base[12..16]
     } else {
         return Descriptor { key: None, pq };
     };
     // Deterministic local lookup key. No serial text in the diagnostics.
-    let hash = bytes[8..12]
+    let hash = base[8..12]
         .iter()
         .chain(serial)
         .fold(0xcbf29ce484222325u64, |acc, byte| {
@@ -198,9 +196,12 @@ mod tests {
         b[12] = 42;
         b[126] = 1;
         b[128..136].copy_from_slice(&[2, 3, 8, 0, 0xe3, 6, 4, 0]);
-        for chunk in b.chunks_exact_mut(128) {
+        for chunk in b.as_chunks_mut::<128>().0 {
             chunk[127] = 0u8.wrapping_sub(chunk.iter().fold(0u8, |s, n| s.wrapping_add(*n)));
         }
+        assert!(parse(&b[..127]).key.is_none());
+        let truncated = parse(&b[..255]);
+        assert!(!truncated.pq && truncated.key.is_some());
         assert!(parse(&b).pq && parse(&b).key.is_some());
         b[130] = 255;
         assert!(!parse(&b).pq);

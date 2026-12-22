@@ -120,10 +120,9 @@ fn draw(name: &str, scale: f32, palette: Palette, frame: &Frame, style: Decorati
             assert_eq!(different, 0, "incremental repaint in {name}");
         }
         let _ = GdiFlush();
-        for pixel in
-            std::slice::from_raw_parts(data.cast::<u8>(), (w * h * 4) as usize).chunks_exact(4)
-        {
-            rgb.extend_from_slice(&[pixel[2], pixel[1], pixel[0]]);
+        let pixels = std::slice::from_raw_parts(data.cast::<u8>(), (w * h * 4) as usize);
+        for &[b, g, r, _] in pixels.as_chunks::<4>().0 {
+            rgb.extend_from_slice(&[r, g, b]);
         }
         drop(canvas);
         drop(target);

@@ -94,7 +94,7 @@ fn sprite(target: &ID2D1RenderTarget) -> Result<ID2D1Bitmap> {
     let image = tauri::image::Image::from_bytes(include_bytes!("../../icons/panel.png"))
         .map_err(|_| Error::from_hresult(E_FAIL))?;
     let mut pixels = image.rgba().to_vec();
-    for px in pixels.chunks_exact_mut(4) {
+    for px in pixels.as_chunks_mut::<4>().0 {
         px.swap(0, 2);
         let a = u16::from(px[3]);
         for channel in &mut px[..3] {
