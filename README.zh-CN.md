@@ -1,8 +1,31 @@
-# 映昼
+<h1 align="center">
+  <img src="public/mark.svg" width="72" height="72" alt=""><br>
+  映昼
+</h1>
 
-**在 Windows 托盘调节多屏亮度** · [English](README.md)
+<p align="center">
+  <strong>在 Windows 托盘调节多屏亮度</strong> · <a href="README.md">English</a>
+</p>
 
-**Windows x64** · [安装版](https://github.com/CosPie/Raymere/releases/download/v0.2.6/Raymere_0.2.6_x64-setup.exe) · [免安装版](https://github.com/CosPie/Raymere/releases/download/v0.2.6/Raymere_0.2.6_x64-portable.zip) · [v0.2.6](https://github.com/CosPie/Raymere/releases/tag/v0.2.6)
+<p align="center">
+  <a href="https://github.com/CosPie/Raymere/releases/latest"><img alt="最新版本" src="https://img.shields.io/github/v/release/CosPie/Raymere?logo=github&amp;color=d65b26"></a>
+  <a href="https://github.com/CosPie/Raymere/releases"><img alt="累计下载量" src="https://img.shields.io/github/downloads/CosPie/Raymere/total?color=147d70"></a>
+  <a href="https://github.com/CosPie/Raymere/actions/workflows/windows.yml"><img alt="主分支 Windows 构建与测试" src="https://img.shields.io/github/actions/workflow/status/CosPie/Raymere/windows.yml?branch=main&amp;label=Windows%20CI&amp;logo=githubactions&amp;logoColor=white"></a>
+  <a href="https://github.com/CosPie/Raymere/stargazers"><img alt="GitHub 星标数" src="https://img.shields.io/github/stars/CosPie/Raymere?style=flat&amp;logo=github&amp;color=b67a13"></a>
+  <a href="LICENSE"><img alt="MIT 许可证" src="https://img.shields.io/github/license/CosPie/Raymere?color=5867aa"></a>
+  <br>
+  <a href="#快速开始"><img alt="Windows x64" src="https://img.shields.io/badge/Windows-x64-0078D4"></a>
+  <a href="src-tauri/Cargo.toml"><img alt="Rust 1.89 及以上" src="https://img.shields.io/badge/Rust-1.89%2B-b54b20?logo=rust&amp;logoColor=white"></a>
+  <a href="src-tauri/tauri.conf.json"><img alt="Tauri 2" src="https://img.shields.io/badge/Tauri-2-087e92?logo=tauri&amp;logoColor=24c8db"></a>
+  <a href="package.json"><img alt="Svelte 5" src="https://img.shields.io/badge/Svelte-5-e44410?logo=svelte&amp;logoColor=ff6433"></a>
+  <a href="src/i18n/languages.json"><img alt="8 种界面语言" src="https://img.shields.io/badge/languages-8-5867aa"></a>
+</p>
+
+<p align="center">
+  <strong><a href="https://github.com/CosPie/Raymere/releases/download/v0.2.6/Raymere_0.2.6_x64-setup.exe">下载安装版</a></strong> ·
+  <strong><a href="https://github.com/CosPie/Raymere/releases/download/v0.2.6/Raymere_0.2.6_x64-portable.zip">下载免安装版</a></strong> ·
+  <a href="https://github.com/CosPie/Raymere/releases/tag/v0.2.6">v0.2.6 更新说明</a>
+</p>
 
 | [控制中心](docs/images/raymere-header-zh-CN.gif) | [托盘快调](docs/images/raymere-tray-zh-CN.gif) |
 | :---: | :---: |

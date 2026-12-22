@@ -1,8 +1,31 @@
-# Raymere
+<h1 align="center">
+  <img src="public/mark.svg" width="72" height="72" alt=""><br>
+  Raymere
+</h1>
 
-**Adjust brightness from the Windows tray** · [简体中文](README.zh-CN.md)
+<p align="center">
+  <strong>Adjust brightness from the Windows tray</strong> · <a href="README.zh-CN.md">简体中文</a>
+</p>
 
-**Windows x64** · [Installer](https://github.com/CosPie/Raymere/releases/download/v0.2.6/Raymere_0.2.6_x64-setup.exe) · [Portable ZIP](https://github.com/CosPie/Raymere/releases/download/v0.2.6/Raymere_0.2.6_x64-portable.zip) · [v0.2.6](https://github.com/CosPie/Raymere/releases/tag/v0.2.6)
+<p align="center">
+  <a href="https://github.com/CosPie/Raymere/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/CosPie/Raymere?logo=github&amp;color=d65b26"></a>
+  <a href="https://github.com/CosPie/Raymere/releases"><img alt="Total downloads" src="https://img.shields.io/github/downloads/CosPie/Raymere/total?color=147d70"></a>
+  <a href="https://github.com/CosPie/Raymere/actions/workflows/windows.yml"><img alt="Windows checks on main" src="https://img.shields.io/github/actions/workflow/status/CosPie/Raymere/windows.yml?branch=main&amp;label=Windows%20CI&amp;logo=githubactions&amp;logoColor=white"></a>
+  <a href="https://github.com/CosPie/Raymere/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/CosPie/Raymere?style=flat&amp;logo=github&amp;color=b67a13"></a>
+  <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/github/license/CosPie/Raymere?color=5867aa"></a>
+  <br>
+  <a href="#quick-start"><img alt="Windows x64" src="https://img.shields.io/badge/Windows-x64-0078D4"></a>
+  <a href="src-tauri/Cargo.toml"><img alt="Rust 1.89 or newer" src="https://img.shields.io/badge/Rust-1.89%2B-b54b20?logo=rust&amp;logoColor=white"></a>
+  <a href="src-tauri/tauri.conf.json"><img alt="Tauri 2" src="https://img.shields.io/badge/Tauri-2-087e92?logo=tauri&amp;logoColor=24c8db"></a>
+  <a href="package.json"><img alt="Svelte 5" src="https://img.shields.io/badge/Svelte-5-e44410?logo=svelte&amp;logoColor=ff6433"></a>
+  <a href="src/i18n/languages.json"><img alt="8 interface languages" src="https://img.shields.io/badge/languages-8-5867aa"></a>
+</p>
+
+<p align="center">
+  <strong><a href="https://github.com/CosPie/Raymere/releases/download/v0.2.6/Raymere_0.2.6_x64-setup.exe">Download installer</a></strong> ·
+  <strong><a href="https://github.com/CosPie/Raymere/releases/download/v0.2.6/Raymere_0.2.6_x64-portable.zip">Portable ZIP</a></strong> ·
+  <a href="https://github.com/CosPie/Raymere/releases/tag/v0.2.6">v0.2.6 release notes</a>
+</p>
 
 | [Control center](docs/images/raymere-header.gif) | [Tray panel](docs/images/raymere-tray.gif) |
 | :---: | :---: |
